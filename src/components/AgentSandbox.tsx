@@ -6,7 +6,7 @@ const defaultResponses: Record<string, string> = {
   'MCP tool design':
     'Pattern — Treat agent tools like public API contracts:\n1. Keep read/inspection tools narrow and typed\n2. Centralize TLS/mTLS auth in a shared transport layer\n3. Return structured query evidence alongside any LLM summary\n(General pattern — no proprietary code or configs.)',
   'K8s pod isolation':
-    'Pattern — Ephemeral per-session pods for embedded analytics:\n1. Provision isolated pod via Kubernetes APIs per session\n2. Gate traffic on explicit readiness probes\n3. Reclaim capacity cleanly on completion or idle timeout\n(Solves stateful limits CPU/memory HPA cannot isolate.)',
+    'Pattern — Logic-based per-analysis pod scaling via Kubernetes APIs:\n1. Provision one isolated pod per session via K8s APIs\n2. Gate traffic on explicit readiness probes\n3. Tear down on completion or idle timeout\n(Used instead of CPU/memory autoscaling for stateful in-process workloads.)',
   'Validation replay':
     'Pattern — Discrete-event virtual-clock simulation:\n1. Model schedules and dependency edges in memory\n2. Advance virtual clock directly to the next event\n3. Surface timing and dependency mismatches before cutover\n(Conceptual overview.)',
 };

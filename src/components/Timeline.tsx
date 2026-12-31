@@ -14,7 +14,7 @@ const timelineData = [
     year: 'Mar 2025',
     title: 'Software Developer & Team Lead · IBM Software',
     description:
-      'Transitioned into AI modernization and R&D—leading an enterprise modernization workstream across multiple consecutive GA releases. Built custom MCP tooling, DuckDB log analytics with NL2SQL, an on-demand Kubernetes pod orchestrator, and a shared mTLS/TLS connectivity layer.',
+      'Transitioned into AI modernization and R&D—leading an enterprise modernization workstream across multiple consecutive GA releases. Built custom MCP tooling, DuckDB log analytics with NL2SQL, logic-based per-analysis pod scaling via Kubernetes APIs, and a shared mTLS/TLS connectivity layer.',
     tags: ['Agentic AI', 'MCP', 'DuckDB', 'FastAPI', 'Open Liberty', 'K8s APIs'],
   },
   {

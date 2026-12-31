@@ -16,11 +16,11 @@
         ]
       },
       {
-        "name": "Kubernetes Orchestration & Shared Security Layer",
-        "description": "Platform infrastructure isolating stateful analytical sessions and standardizing transport security across product workstreams.",
+        "name": "Per-Analysis Pod Scaling (K8s APIs) & Shared Security",
+        "description": "Pragmatic pod scaling logic for isolated analytical sessions and standardized transport security across product workstreams.",
         "impact": [
-          "Designed an on-demand pod lifecycle orchestrator (Python, FastAPI, Kubernetes APIs) to provision, readiness-gate, and tear down isolated DuckDB pods",
-          "Solved stateful in-process workload isolation limits that standard CPU/memory autoscaling could not handle",
+          "Implemented logic-based, on-demand pod scaling (Python, FastAPI, Kubernetes APIs) to provision, readiness-gate, and tear down one isolated DuckDB pod per analysis session",
+          "Used explicit per-session scaling logic instead of CPU/memory autoscaling because stateful in-process workloads could not be safely shared",
           "Architected a shared transport and auth layer (mTLS, TLS, Basic Auth) adopted across product workstreams to eliminate duplicate connectivity code"
         ]
       },
