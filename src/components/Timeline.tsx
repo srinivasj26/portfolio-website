@@ -14,15 +14,15 @@ const timelineData = [
     year: 'Mar 2025',
     title: 'Software Developer & Team Lead · IBM Software',
     description:
-      'Transitioned into AI modernization and R&D—leading an enterprise modernization workstream across multiple consecutive GA releases. Built custom MCP tooling, DuckDB/NL2SQL analytics, an on-demand Kubernetes pod orchestrator, and a shared mTLS/TLS connectivity layer.',
-    tags: ['MCP', 'NL2SQL', 'DuckDB', 'FastAPI', 'Open Liberty', 'K8s APIs'],
+      'Transitioned into AI modernization and R&D—leading an enterprise modernization workstream across multiple consecutive GA releases. Built custom MCP tooling, DuckDB log analytics with NL2SQL, an on-demand Kubernetes pod orchestrator, and a shared mTLS/TLS connectivity layer.',
+    tags: ['Agentic AI', 'MCP', 'DuckDB', 'FastAPI', 'Open Liberty', 'K8s APIs'],
   },
   {
     year: 'Jun 2026',
     title: 'Upstream Open Source · IBM BeeAI',
     description:
       'Merged PR #1491 in i-am-bee/beeai-framework, upgrading TypeScript LangChain agent adapters across 5 packages with utility modules and unit test coverage.',
-    tags: ['TypeScript', 'LangChain', 'Open Source', 'PR #1491'],
+    tags: ['BeeAI', 'LangChain', 'Open Source', 'PR #1491'],
   },
   {
     year: 'Nov 2026',

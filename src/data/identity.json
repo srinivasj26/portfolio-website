@@ -3,10 +3,10 @@
   "shortName": "Srinivas",
   "location": "Bengaluru, India",
   "title": "Software Engineer & Team Lead",
-  "subtitle": "Distributed Backend · Agentic AI (MCP, NL2SQL) · Kubernetes",
-  "tagline": "Building distributed backend services, agentic AI tooling, Kubernetes workload orchestration, and discrete-event validation simulators in Java, Python, and TypeScript.",
+  "subtitle": "Distributed Backend · Agentic AI · MCP · Kubernetes",
+  "tagline": "Building distributed backend services, agentic AI tooling, Kubernetes workload orchestration, and discrete-event validation simulators in Java and Python.",
   "aboutParagraphs": [
-    "Software Engineer and Team Lead with 4.5+ years at IBM building distributed backend services, agentic AI tooling (MCP, NL2SQL), and Kubernetes workload orchestration in Java, Python, and TypeScript.",
+    "Software Engineer and Team Lead with 4.5+ years at IBM building distributed backend services, agentic AI tooling (MCP), and Kubernetes workload orchestration in Java and Python.",
     "At IBM Software in Bengaluru, I serve as Team & Scrum Lead for an enterprise modernization workstream across multiple consecutive GA releases—owning architecture reviews, sprint execution, cross-team dependencies, and engineering mentorship. I have also designed shared connectivity and authentication infrastructure (mTLS, TLS, Basic Auth) adopted across product workstreams, co-invented a published time-compression validation method (IPCOM000279028D), and contributed upstream to IBM's BeeAI open-source framework (PR #1491).",
     "Previously in IBM Consulting (Jun 2022 – Feb 2025), I built automated multi-RDBMS data archival pipelines (DB2, Oracle, MS SQL Server) for a core banking platform and Java Spring Boot billing ingestion microservices deployed on Kubernetes and Azure with Jenkins CI/CD."
   ],
