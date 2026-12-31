@@ -17,19 +17,28 @@ type CertificationItem = {
   url?: string | null;
 };
 
+type EducationItem = {
+  degree: string;
+  institution: string;
+  year: string;
+  cgpa?: string;
+};
+
 type RecognitionData = {
   awards?: AwardItem[];
   certifications?: CertificationItem[];
+  education?: EducationItem;
 };
 
 const data = recognitionData as RecognitionData;
 const awards = data.awards ?? [];
 const certifications = data.certifications ?? [];
+const education = data.education;
 
 const Recognition: React.FC = () => {
   const hasAwards = awards.length > 0;
   const hasCerts = certifications.length > 0;
-  if (!hasAwards && !hasCerts) {
+  if (!hasAwards && !hasCerts && !education) {
     return null;
   }
 
@@ -40,13 +49,13 @@ const Recognition: React.FC = () => {
           <span className="section-label animate-fade-in-up">Recognition</span>
           <div className="section-header animate-fade-in-up delay-100">
             <Award className="section-icon" size={32} aria-hidden />
-            <h2 id="recognition-heading">Awards &amp; certifications</h2>
+            <h2 id="recognition-heading">Honors, certifications &amp; education</h2>
           </div>
         </div>
 
         {hasAwards && (
           <div className="recognition-block">
-            <h3 className="recognition-block-title">Awards &amp; recognition</h3>
+            <h3 className="recognition-block-title">Honors &amp; awards</h3>
             <div className="recognition-list">
               {awards.map((item, idx) => (
                 <article
@@ -102,6 +111,20 @@ const Recognition: React.FC = () => {
                 </article>
               ))}
             </div>
+          </div>
+        )}
+
+        {education && (
+          <div className="recognition-block">
+            <h3 className="recognition-block-title">Education</h3>
+            <article className="recognition-item scroll-reveal animate-fade-in-up">
+              <div className="recognition-item-content">
+                <h4 className="recognition-title">{education.degree}</h4>
+                <p className="recognition-meta">
+                  {[education.institution, education.year, education.cgpa].filter(Boolean).join(' · ')}
+                </p>
+              </div>
+            </article>
           </div>
         )}
       </div>

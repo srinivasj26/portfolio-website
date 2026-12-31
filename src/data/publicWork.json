@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "Defensive Patent Publication",
+    "id": "IPCOM000279028D",
+    "date": "Nov 2026",
+    "title": "Systems and Methods for Accelerated Time-Based Software Validation",
+    "summary": "Co-Inventor. Designed configurable time-scale schedule compression with automated multi-cycle dependency adjustment and inverse log-timeline reconstruction for accelerated time-based software validation.",
+    "url": "https://priorart.ip.com/IPCOM/00279028D",
+    "cta": "View on IP.com"
+  },
+  {
+    "kind": "Open Source · Merged PR",
+    "id": "PR #1491",
+    "date": "Jun 2026",
+    "title": "IBM BeeAI Agent Framework — TypeScript LangChain Adapter Upgrade",
+    "summary": "Merged upstream contribution to i-am-bee/beeai-framework upgrading TypeScript LangChain agent adapters across 5 packages, adding adapter utility modules and unit test coverage.",
+    "url": "https://github.com/i-am-bee/beeai-framework/pull/1491",
+    "cta": "View PR on GitHub"
+  }
+]

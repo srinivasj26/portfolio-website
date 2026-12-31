@@ -3,6 +3,8 @@ import identity from '../data/identity.json';
 import { User } from 'lucide-react';
 
 const About: React.FC = () => {
+  const paragraphs = identity.aboutParagraphs ?? [];
+
   return (
     <section id="about" className="section-padding about-section" aria-labelledby="about-heading">
       <div className="container">
@@ -15,11 +17,25 @@ const About: React.FC = () => {
             </div>
 
             <div className="glass-panel text-content animate-fade-in-up delay-200">
-              {identity.about.split('. ').map((sentence, idx) => (
+              {paragraphs.map((paragraph, idx) => (
                 <p key={idx} className={`delay-${(idx + 1) * 100}`}>
-                  {sentence}{idx !== identity.about.split('. ').length - 1 ? '.' : ''}
+                  {paragraph}
                 </p>
               ))}
+              <dl className="about-facts">
+                <div>
+                  <dt>Experience</dt>
+                  <dd>4.5+ years @ IBM</dd>
+                </div>
+                <div>
+                  <dt>Location</dt>
+                  <dd>{identity.location}</dd>
+                </div>
+                <div>
+                  <dt>Public IP &amp; OSS</dt>
+                  <dd>Patent Co-Inventor · BeeAI PR #1491</dd>
+                </div>
+              </dl>
             </div>
           </div>
         </div>

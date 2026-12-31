@@ -1,26 +1,60 @@
 [
   {
-    "role": "Software Engineer",
-    "company": "IBM India Software Labs — Bangalore",
-    "duration": "2022 – Present",
-    "description": "Backend engineering and agentic AI: building scalable systems, APIs, and tooling that turn complex problems into workflows people can actually use.",
+    "role": "Software Developer",
+    "company": "IBM Software — Bengaluru, India",
+    "scope": "Team Lead · AI Modernization & R&D",
+    "duration": "Mar 2025 – Present",
+    "description": "Enterprise migration platform modernizing mission-critical batch schedulers and workloads across cloud and on-prem environments.",
     "projects": [
       {
-        "name": "Backend systems & APIs",
-        "description": "Designed and built production backend systems in Java and Spring Boot—REST APIs, microservices, and data layers powering large-scale enterprise clients.",
+        "name": "Workstream Leadership & Agentic AI Tooling",
+        "description": "Team & Scrum Lead across multiple consecutive GA releases, pairing architecture reviews and sprint delivery with custom MCP tooling and natural-language diagnostics.",
         "impact": [
-          "Scalable APIs and microservices in production",
-          "Clear contracts and reliability for downstream teams",
-          "SQL and data modeling for performance and consistency"
+          "Own architecture reviews, sprint execution, cross-team dependencies, and engineering mentorship with consistent on-schedule delivery",
+          "Built custom Model Context Protocol (MCP) tools (Java/Open Liberty, Python) for autonomous workload inspection",
+          "Delivered a FastAPI + DuckDB log-analytics API with NL2SQL and LLM summaries, replacing manual analyst queries"
         ]
       },
       {
-        "name": "AI-driven migration platform",
-        "description": "Led design and build of an agentic AI platform: tools on legacy systems, LLM-backed agents, and a natural-language interface so developers can run complex migration workflows via chat.",
+        "name": "Kubernetes Orchestration & Shared Security Layer",
+        "description": "Platform infrastructure isolating stateful analytical sessions and standardizing transport security across product workstreams.",
         "impact": [
-          "Reduces complexity of migration workflows",
-          "Makes internal tooling accessible without deep domain docs",
-          "Faster analysis and execution through AI-assisted automation"
+          "Designed an on-demand pod lifecycle orchestrator (Python, FastAPI, Kubernetes APIs) to provision, readiness-gate, and tear down isolated DuckDB pods",
+          "Solved stateful in-process workload isolation limits that standard CPU/memory autoscaling could not handle",
+          "Architected a shared transport and auth layer (mTLS, TLS, Basic Auth) adopted across product workstreams to eliminate duplicate connectivity code"
+        ]
+      },
+      {
+        "name": "Time-Compression & Validation Simulation",
+        "description": "Accelerating lengthy enterprise migration validation cycles through live schedule compression and offline virtual-clock replay.",
+        "impact": [
+          "Built an end-to-end Java runtime schedule-compression accelerator preserving dependency order and reconstructing expanded log timelines (co-inventor, IPCOM000279028D)",
+          "Leading R&D on a Python discrete-event simulator with an in-memory virtual clock to replay full-day schedules offline before cutover"
+        ]
+      }
+    ]
+  },
+  {
+    "role": "Application Developer",
+    "company": "IBM Consulting — Bengaluru, India",
+    "scope": "Banking & Telecom Data Systems",
+    "duration": "Jun 2022 – Feb 2025",
+    "description": "Data automation pipelines and cloud-native microservices delivered for enterprise banking and telecom systems.",
+    "projects": [
+      {
+        "name": "Multi-RDBMS Data Archival Automation (Banking)",
+        "description": "Automated archival workflows across DB2, Oracle, and MS SQL Server for a core banking platform.",
+        "impact": [
+          "Built automated archival pipelines using Python, PowerShell, and SQL",
+          "Automated schema relationship mapping and batch runs to reduce manual effort"
+        ]
+      },
+      {
+        "name": "Backend Ingestion APIs & Billing Microservices (Telecom)",
+        "description": "Java Spring Boot RESTful services delivered as part of a monolith-to-microservices migration on Azure and Kubernetes.",
+        "impact": [
+          "Parsed, validated, and persisted binary billing files in MySQL via Spring Boot REST APIs",
+          "Deployed containerized services on Kubernetes and Azure with Jenkins CI/CD"
         ]
       }
     ]

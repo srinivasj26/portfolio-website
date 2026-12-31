@@ -1,22 +1,44 @@
 [
   {
-    "category": "Core Languages",
-    "items": ["Java", "Python", "SQL", "TypeScript"]
+    "category": "Languages",
+    "items": ["Java (8–21)", "Python", "TypeScript", "SQL", "Shell"]
   },
   {
-    "category": "Backend Engineering",
-    "items": ["Spring Boot", "REST API Design", "Microservices architecture", "JPA / Hibernate", "Distributed systems"]
+    "category": "Backend & Data",
+    "items": [
+      "Spring Boot",
+      "FastAPI",
+      "Open Liberty",
+      "REST / OpenAPI",
+      "Microservices",
+      "JPA / JDBC",
+      "DuckDB",
+      "MySQL",
+      "Oracle",
+      "MS SQL Server",
+      "DB2"
+    ]
   },
   {
-    "category": "AI / Automation",
-    "items": ["Agentic AI systems", "LLM-based workflow automation", "WatsonX integrations", "AI-assisted developer tools"]
+    "category": "AI & Agentic Systems",
+    "items": [
+      "Model Context Protocol (MCP)",
+      "LangChain",
+      "NL2SQL",
+      "LLM & Agent Tooling",
+      "IBM watsonx"
+    ]
   },
   {
-    "category": "Data & Messaging",
-    "items": ["SQL optimization", "Redis", "Apache Kafka"]
-  },
-  {
-    "category": "Infrastructure",
-    "items": ["Docker", "Kubernetes", "AWS fundamentals"]
+    "category": "Cloud, Infra & Security",
+    "items": [
+      "Kubernetes (K8s APIs)",
+      "Docker",
+      "AWS",
+      "Azure",
+      "TLS / mTLS",
+      "CI/CD (Jenkins)",
+      "Linux"
+    ]
   }
 ]

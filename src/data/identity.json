@@ -1,12 +1,21 @@
 {
-  "name": "Srinivas",
-  "title": "Software Engineer",
-  "subtitle": "Problem solver · Aspiring architect · AI enthusiast",
-  "tagline": "I love turning hard problems into clear systems—with software, thoughtful architecture, and AI that actually helps people ship.",
-  "about": "I am a Software Engineer at IBM India Software Labs, focused on building systems that automate complex workflows, improve developer productivity, and accelerate modernization of large-scale enterprise platforms. My work involves designing backend systems, developer tooling, and AI-assisted solutions that simplify traditionally complex tasks such as migrations and system analysis. Recently, I have been working on agentic AI-based tooling, building tools that run on legacy systems and intelligent agents that interact with these tools through a natural language interface. This allows developers to perform complex workflows through a simple AI-driven chat interface, dramatically improving usability, speed, and efficiency. I enjoy solving difficult engineering problems, building automation that removes manual work, and designing systems that make complex technology easier to use. My long-term goal is to grow into a technical leader and architect, designing large-scale systems and building platforms that enable entire teams to move faster.",
+  "name": "J Srinivasalu",
+  "shortName": "Srinivas",
+  "location": "Bengaluru, India",
+  "title": "Software Engineer & Team Lead",
+  "subtitle": "Distributed Backend · Agentic AI (MCP, NL2SQL) · Kubernetes",
+  "tagline": "Building distributed backend services, agentic AI tooling, Kubernetes workload orchestration, and discrete-event validation simulators in Java, Python, and TypeScript.",
+  "aboutParagraphs": [
+    "Software Engineer and Team Lead with 4.5+ years at IBM building distributed backend services, agentic AI tooling (MCP, NL2SQL), and Kubernetes workload orchestration in Java, Python, and TypeScript.",
+    "At IBM Software in Bengaluru, I serve as Team & Scrum Lead for an enterprise modernization workstream across multiple consecutive GA releases—owning architecture reviews, sprint execution, cross-team dependencies, and engineering mentorship. I have also designed shared connectivity and authentication infrastructure (mTLS, TLS, Basic Auth) adopted across product workstreams, co-invented a published time-compression validation method (IPCOM000279028D), and contributed upstream to IBM's BeeAI open-source framework (PR #1491).",
+    "Previously in IBM Consulting (Jun 2022 – Feb 2025), I built automated multi-RDBMS data archival pipelines (DB2, Oracle, MS SQL Server) for a core banking platform and Java Spring Boot billing ingestion microservices deployed on Kubernetes and Azure with Jenkins CI/CD."
+  ],
   "links": {
     "github": "https://github.com/J-Srinivasalu",
     "linkedin": "https://www.linkedin.com/in/j-srinivasalu/",
-    "email": "mailto:srinivasalujuldi@gmail.com"
+    "email": "mailto:srinivasalujuldi@gmail.com",
+    "patent": "https://priorart.ip.com/IPCOM/00279028D",
+    "beeaiPr": "https://github.com/i-am-bee/beeai-framework/pull/1491",
+    "resume": "/J_Srinivasalu_Resume.pdf"
   }
 }

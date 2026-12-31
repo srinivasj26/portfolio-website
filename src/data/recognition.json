@@ -1,39 +1,44 @@
 {
   "awards": [
     {
-      "title": "Top performance rating (PBC)",
-      "description": "Rated in the top performance category in IBM’s Personal Business Commitment (PBC) year-end evaluation for two consecutive years, reflecting consistent delivery and impact.",
+      "title": "IBM Top Performer",
+      "description": "Recognized for consistent delivery, technical ownership, and engineering impact across two consecutive years.",
       "date": "2024 & 2025",
       "issuer": "IBM"
     },
     {
-      "title": "Manager’s Choice Award",
-      "description": "Quarterly recognition nominated by my manager for demonstrating values and behaviors that drive team and business outcomes. Recipients are acknowledged across the organization.",
-      "date": "Q2 2024",
+      "title": "IBM AI Dev-Productivity Champion",
+      "description": "Recognized for advancing AI-assisted engineering workflows and developer productivity across teams.",
+      "date": "2026",
+      "issuer": "IBM"
+    },
+    {
+      "title": "Client & Partner Success Award",
+      "description": "Recognized for strong delivery outcomes and collaboration supporting enterprise client engagements.",
+      "date": "2024",
       "issuer": "IBM"
     }
   ],
   "certifications": [
     {
-      "name": "IBM Certified Advocate - Cloud v2",
-      "issuer": "IBM",
-      "description": "Foundational certification in cloud computing basics, IBM Cloud platform essentials, and cloud deployment models.",
-      "date": null,
+      "name": "Microsoft Certified: Azure AI Fundamentals",
+      "issuer": "Microsoft",
+      "description": "Foundational concepts in AI, machine learning, and cloud AI services on Microsoft Azure.",
+      "date": "2024",
       "url": null
     },
     {
       "name": "AWS Certified Cloud Practitioner",
       "issuer": "Amazon Web Services",
-      "description": "Validates foundational understanding of AWS Cloud services, security and compliance, and cloud concepts.",
-      "date": null,
-      "url": null
-    },
-    {
-      "name": "Microsoft Certified: Azure AI Fundamentals",
-      "issuer": "Microsoft",
-      "description": "Demonstrates knowledge of AI and machine learning concepts and Azure services for building AI solutions.",
-      "date": null,
+      "description": "Core understanding of AWS cloud services, security, architecture principles, and operations.",
+      "date": "2023",
       "url": null
     }
-  ]
+  ],
+  "education": {
+    "degree": "B.Tech, Electronics & Communication Engineering",
+    "institution": "DBRAIT, Pondicherry University",
+    "year": "2021",
+    "cgpa": "CGPA: 7.81 / 10"
+  }
 }

@@ -5,12 +5,15 @@ import App from './App';
 
 // Mock heavy components to keep tests fast and avoid WebGL/Three.js in jsdom
 vi.mock('./components/CustomCursor', () => ({ default: () => null }));
+vi.mock('./components/Navbar', () => ({ default: () => <nav data-testid="navbar">Navbar</nav> }));
 vi.mock('./components/Hero', () => ({ default: () => <div data-testid="hero">Hero</div> }));
 vi.mock('./components/Scene', () => ({ default: () => null }));
 vi.mock('./components/Manifesto', () => ({ default: () => null }));
 vi.mock('./components/About', () => ({ default: () => null }));
 vi.mock('./components/Timeline', () => ({ default: () => null }));
 vi.mock('./components/Skills', () => ({ default: () => null }));
+vi.mock('./components/PublicWork', () => ({ default: () => null }));
+vi.mock('./components/Recognition', () => ({ default: () => null }));
 vi.mock('./components/AgentSandbox', () => ({ default: () => null }));
 vi.mock('./components/Experience', () => ({ default: () => null }));
 vi.mock('./components/Footer', () => ({ default: () => null }));
